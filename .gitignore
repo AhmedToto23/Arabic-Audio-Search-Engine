@@ -1,0 +1,45 @@
+# ── Data (too large for Git) ──────────────────────────────────
+data/
+*.wav
+*.mp3
+*.flac
+*.ogg
+
+# ── Model cache ───────────────────────────────────────────────
+~/.cache/huggingface/
+*.bin
+*.safetensors
+
+# ── FAISS artifacts (regenerate from notebook) ────────────────
+*.index
+*.pkl
+*.npy
+
+# ── Python ────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual environment ───────────────────────────────────────
+venv/
+.venv/
+env/
+.env/
+
+# ── Jupyter ───────────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── OS ────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── IDE ───────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
